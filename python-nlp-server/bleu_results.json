@@ -1,0 +1,67 @@
+{
+  "per_intent": {
+    "salam": {
+      "bleu-1": 0.9117647058823529,
+      "bleu-2": 0.8951244448879759,
+      "bleu-3": 0.8788071967841672,
+      "bleu-4": 0.8592899528284996,
+      "cumulative": 0.8592899528284996
+    },
+    "terima_kasih": {
+      "bleu-1": 1.0,
+      "bleu-2": 1.0,
+      "bleu-3": 1.0,
+      "bleu-4": 1.0,
+      "cumulative": 1.0
+    },
+    "batal": {
+      "bleu-1": 1.0,
+      "bleu-2": 1.0,
+      "bleu-3": 1.0,
+      "bleu-4": 1.0,
+      "cumulative": 1.0
+    },
+    "tidak_ada": {
+      "bleu-1": 0.9487294800164372,
+      "bleu-2": 0.9219993265329068,
+      "bleu-3": 0.8933313693028264,
+      "bleu-4": 0.8606031405392816,
+      "cumulative": 0.8606031405392816
+    },
+    "surat_pindah": {
+      "bleu-1": 1.0,
+      "bleu-2": 1.0,
+      "bleu-3": 1.0,
+      "bleu-4": 1.0,
+      "cumulative": 1.0
+    },
+    "surat_miskin": {
+      "bleu-1": 1.0,
+      "bleu-2": 1.0,
+      "bleu-3": 1.0,
+      "bleu-4": 1.0,
+      "cumulative": 1.0
+    },
+    "surat_pengantar": {
+      "bleu-1": 1.0,
+      "bleu-2": 1.0,
+      "bleu-3": 1.0,
+      "bleu-4": 1.0,
+      "cumulative": 1.0
+    },
+    "cek_status": {
+      "bleu-1": 1.0,
+      "bleu-2": 1.0,
+      "bleu-3": 1.0,
+      "bleu-4": 1.0,
+      "cumulative": 1.0
+    }
+  },
+  "corpus": {
+    "bleu-1": 0.9805194805194806,
+    "bleu-2": 0.9731084452696497,
+    "bleu-3": 0.9654412450123533,
+    "bleu-4": 0.9563991415950664,
+    "cumulative": 0.9563991415950664
+  }
+}
